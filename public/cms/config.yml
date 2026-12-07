@@ -19,7 +19,7 @@ slug:
 collections:
   - name: "ajustes"
     label: "Página de inicio"
-    media_folder: "public/images/inicio"
+    media_folder: "/public/images/inicio"
     public_folder: "/images/inicio"
     files:
       - name: "general"
@@ -79,6 +79,13 @@ collections:
           - { label: "Redes: Instagram", name: "redes_instagram", widget: "string" }
           - { label: "Redes: Facebook", name: "redes_facebook", widget: "string" }
           - { label: "WhatsApp", name: "whatsapp_numero", widget: "string", hint: "Solo dígitos con código de país. Ej: 50660658625" }
+          - label: "Catálogo (PDF)"
+            name: "catalogo_pdf"
+            widget: "file"
+            required: false
+            media_folder: "/public/catalogos"
+            public_folder: "/catalogos"
+            hint: "Sube el PDF del catálogo. Esta ruta se puede compartir como enlace; no se muestra en la página."
 
   - name: "colores"
     label: "Colores"
@@ -110,7 +117,7 @@ collections:
     identifier_field: "nombre"
     summary: "{{nombre}}"
     sortable_fields: ["orden", "nombre"]
-    media_folder: "public/images/categorias"
+    media_folder: "/public/images/categorias"
     public_folder: "/images/categorias"
     fields:
       - { label: "Nombre", name: "nombre", widget: "string" }
@@ -130,14 +137,14 @@ collections:
     identifier_field: "nombre"
     summary: "{{nombre}} — {{precio}}"
     sortable_fields: ["orden", "nombre"]
-    media_folder: "public/images/productos"
+    media_folder: "/public/images/productos"
     public_folder: "/images/productos"
     fields:
       - { label: "Nombre", name: "nombre", widget: "string" }
       - { label: "Precio", name: "precio", widget: "string", hint: "Ejemplo: ₡42.000" }
-      - { label: "Tallas", name: "tallas", widget: "string", required: false, hint: "Ejemplo: XS, S, M" }
+      - { label: "Tallas", name: "tallas", widget: "string", required: false, hint: "Debe coincidir con las tallas del inventario. Ejemplo: XS, S, M" }
       - { label: "Imagen", name: "imagen", widget: "image", choose_url: true }
-      - { label: "Etiqueta", name: "badge", widget: "string", required: false, hint: "Ejemplo: Nuevo, Más vendido" }
+      - { label: "Etiqueta", name: "badge", widget: "string", required: false, hint: "Texto de referencia. La etiqueta visible se calcula automáticamente con el stock." }
       - label: "Estilo de etiqueta"
         name: "badge_estilo"
         widget: "select"
@@ -149,6 +156,7 @@ collections:
         name: "colores"
         widget: "list"
         summary: "{{fields.color}}"
+        hint: "Usa el mismo color (hex) que aparece en la colección Colores; así se asocian el código, las fotos y el inventario."
         field: { label: "Color", name: "color", widget: "color" }
       - label: "Fotos por color"
         name: "fotos_por_color"
@@ -173,13 +181,15 @@ collections:
             name: "imagen"
             widget: "image"
             choose_url: true
-      - { label: "Stock total", name: "stock", widget: "number", value_type: "int", default: 0, min: 0, hint: "Se usa si no hay inventario por color y talla." }
+            media_folder: "/public/images/productos/variantes"
+            public_folder: "/images/productos/variantes"
+      - { label: "Stock total", name: "stock", widget: "number", value_type: "int", default: 0, min: 0, hint: "Total del diseño. Si llenas el inventario, el total y la etiqueta se calculan automáticamente." }
       - label: "Inventario por color y talla"
         name: "inventario"
         widget: "list"
         required: false
         summary: "{{fields.codigo}} / {{fields.talla}} — {{fields.stock}}"
-        hint: "Una fila por color y talla. Si agregas filas, se usa este inventario; si está vacío, se usa el stock total."
+        hint: "Una fila por color y talla. En este ingreso hay 1 unidad por combinación (3 colores × 3 tallas = 9). Si dejas la lista vacía, se usa el stock total."
         fields:
           - label: "Código de color"
             name: "codigo"
