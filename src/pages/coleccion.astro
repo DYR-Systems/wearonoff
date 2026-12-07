@@ -77,6 +77,7 @@ const productsData = productos.map((producto) => ({
     anuncioTexto={a.anuncio_texto}
     anuncioEnlace={a.anuncio_enlace}
     anuncioEnlaceTexto={a.anuncio_enlace_texto}
+    catalogoPdf={a.catalogo_pdf}
   />
 
   <main>
@@ -254,5 +255,5 @@ const productsData = productos.map((producto) => ({
     </div>
   </div>
 
-  <Footer marca="WearOnOff" />
+  <Footer marca="WearOnOff" catalogoPdf={a.catalogo_pdf} />
 </Layout>

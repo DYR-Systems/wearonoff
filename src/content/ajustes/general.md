@@ -61,5 +61,5 @@ redes_handle: "HECHO PARA LA SALUD · #WEARONOFF"
 redes_instagram: "https://www.instagram.com/"
 redes_facebook: "https://www.facebook.com/"
 whatsapp_numero: "50660658625"
-catalogo_pdf: "/catalogos/catalogo.pdf"
+catalogo_pdf: "/catalogos/catalogo-wearonoff.pdf"
 ---

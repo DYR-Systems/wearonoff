@@ -4,6 +4,7 @@ interface Props {
   anuncioTexto?: string;
   anuncioEnlace?: string;
   anuncioEnlaceTexto?: string;
+  catalogoPdf?: string;
 }
 
 const {
@@ -11,6 +12,7 @@ const {
   anuncioTexto = '',
   anuncioEnlace = '#colores',
   anuncioEnlaceTexto = 'Compra ahora',
+  catalogoPdf = '',
 } = Astro.props;
 
 const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
@@ -43,6 +45,9 @@ const home = path === '/' ? '' : '/';
       <a href={`${home}#colores`}>Colores</a>
       <a href={`${home}#historia`}>Nuestra historia</a>
       <a href={`${home}#equipo`}>Pedidos grupales</a>
+      {catalogoPdf && (
+        <a href={catalogoPdf} target="_blank" rel="noopener">Catálogo</a>
+      )}
     </nav>
 
     <a class="wearonoff-logo" href="/" aria-label="WEARONOFF">
@@ -107,5 +112,8 @@ const home = path === '/' ? '' : '/';
     <a href={`${home}#colores`}>Colores</a>
     <a href={`${home}#historia`}>Nuestra historia</a>
     <a href={`${home}#equipo`}>Pedidos grupales</a>
+    {catalogoPdf && (
+      <a href={catalogoPdf} target="_blank" rel="noopener">Catálogo</a>
+    )}
   </nav>
 </div>
