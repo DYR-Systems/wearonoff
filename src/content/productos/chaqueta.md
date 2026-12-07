@@ -1,8 +1,8 @@
 ---
-nombre: "Chaqueta"
+nombre: "Chaqueta médica"
 precio: "₡30.000"
 tallas: "XS, S, M"
-imagen: "/images/productos/52002.webp"
+imagen: "/images/productos/chaqueta.webp"
 badge: "9 en stock"
 badge_estilo: "dark"
 stock: 9
@@ -12,11 +12,11 @@ colores:
   - color: "#07060c"
 fotos_por_color:
   - codigo: G4
-    imagen: /images/productos/variantes/52002-g4.webp
+    imagen: /images/productos/variantes/chaqueta-rosa-salmon.webp
   - codigo: G24
-    imagen: /images/productos/variantes/52002-g24.webp
+    imagen: /images/productos/variantes/chaqueta-borgona.webp
   - codigo: G27
-    imagen: /images/productos/variantes/52002-g27.webp
+    imagen: /images/productos/variantes/chaqueta-negro.webp
 inventario:
   - codigo: G4
     talla: XS

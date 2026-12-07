@@ -2,7 +2,7 @@
 nombre: "Conjunto quirúrgico cuello Mao"
 precio: "₡26.000"
 tallas: "XS, S, M"
-imagen: "/images/productos/42024.webp"
+imagen: "/images/productos/conjunto-cuello-mao.webp"
 badge: "9 en stock"
 badge_estilo: "dark"
 stock: 9
@@ -12,11 +12,11 @@ colores:
   - color: "#92bbbd"
 fotos_por_color:
   - codigo: G24
-    imagen: /images/productos/variantes/42024-g24.webp
+    imagen: /images/productos/variantes/conjunto-cuello-mao-borgona.webp
   - codigo: G28
-    imagen: /images/productos/variantes/42024-g28-v2.webp
+    imagen: /images/productos/variantes/conjunto-cuello-mao-cafe.webp
   - codigo: G8
-    imagen: /images/productos/variantes/42024-g8-v2.webp
+    imagen: /images/productos/variantes/conjunto-cuello-mao-azul-cielo.webp
 inventario:
   - codigo: G24
     talla: XS

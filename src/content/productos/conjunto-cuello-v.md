@@ -2,7 +2,7 @@
 nombre: "Conjunto quirúrgico cuello V"
 precio: "₡26.000"
 tallas: "XS, S, M"
-imagen: "/images/productos/42051.webp"
+imagen: "/images/productos/conjunto-cuello-v.webp"
 badge: "9 en stock"
 badge_estilo: "dark"
 stock: 9
@@ -12,11 +12,11 @@ colores:
   - color: "#c8dd92"
 fotos_por_color:
   - codigo: G8
-    imagen: /images/productos/variantes/42051-g8.webp
+    imagen: /images/productos/variantes/conjunto-cuello-v-azul-cielo.webp
   - codigo: G21
-    imagen: /images/productos/variantes/42051-g21.webp
+    imagen: /images/productos/variantes/conjunto-cuello-v-azul-marino.webp
   - codigo: G2
-    imagen: /images/productos/variantes/42051-g2.webp
+    imagen: /images/productos/variantes/conjunto-cuello-v-verde-lima.webp
 inventario:
   - codigo: G8
     talla: XS

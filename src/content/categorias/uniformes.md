@@ -1,6 +1,6 @@
 ---
 nombre: "Uniformes"
-imagen: "/images/productos/42166.webp"
+imagen: "/images/productos/enterizo-quirurgico.webp"
 enlace: "#productos"
 orden: 1
 ---

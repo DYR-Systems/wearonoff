@@ -2,7 +2,7 @@
 nombre: "Enterizo quirúrgico"
 precio: "₡35.000"
 tallas: "XS, S, M"
-imagen: "/images/productos/42166.webp"
+imagen: "/images/productos/enterizo-quirurgico.webp"
 badge: "9 en stock"
 badge_estilo: "dark"
 stock: 9
@@ -12,11 +12,11 @@ colores:
   - color: "#07060c"
 fotos_por_color:
   - codigo: G21
-    imagen: /images/productos/variantes/42166-g21.webp
+    imagen: /images/productos/variantes/enterizo-quirurgico-azul-marino.webp
   - codigo: G20
-    imagen: /images/productos/variantes/42166-g20.webp
+    imagen: /images/productos/variantes/enterizo-quirurgico-azul-petroleo.webp
   - codigo: G27
-    imagen: /images/productos/variantes/42166-g27.webp
+    imagen: /images/productos/variantes/enterizo-quirurgico-negro.webp
 inventario:
   - codigo: G21
     talla: XS

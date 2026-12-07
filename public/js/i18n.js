@@ -159,6 +159,7 @@
     "Conjunto quirúrgico cuello V": "V-neck surgical set",
     "Enterizo quirúrgico": "Surgical jumpsuit",
     "Chaqueta": "Jacket",
+    "Chaqueta médica": "Medical jacket",
     "Chaquetas": "Jackets",
     "Uniforme quirúrgico": "Surgical uniform",
     "Conjunto con chaqueta": "Set with jacket",
