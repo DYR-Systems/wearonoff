@@ -2,9 +2,10 @@
 interface Props {
   marca?: string;
   catalogoPdf?: string;
+  whatsapp?: string;
 }
 
-const { marca = 'WearOnOff', catalogoPdf = '' } = Astro.props;
+const { marca = 'WearOnOff', catalogoPdf = '', whatsapp = '50660658625' } = Astro.props;
 const year = new Date().getFullYear();
 const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
 const home = path === '/' ? '' : '/';
@@ -19,7 +20,7 @@ const home = path === '/' ? '' : '/';
           <li><a href={`${home}#preguntas`}>Centro de ayuda</a></li>
           <li><a href={`${home}#preguntas`}>Envío y entregas</a></li>
           <li><a href={`${home}#preguntas`}>Devoluciones y cambios</a></li>
-          <li><a href="mailto:hola@wearonoff.com">Contáctanos</a></li>
+          <li><a href={`https://wa.me/${whatsapp}`} target="_blank" rel="noopener">Contáctanos</a></li>
         </ul>
       </div>
       <div>

@@ -202,7 +202,9 @@ const productsData = productos.map((producto) => ({
         <div class="wearonoff-products__more">
           <a
             class="wearonoff-btn wearonoff-btn--outline"
-            href="mailto:hola@wearonoff.com?subject=Consulta%20por%20un%20dise%C3%B1o"
+            href={`https://wa.me/${a.whatsapp_numero}?text=Hola%2C%20busco%20otro%20dise%C3%B1o.`}
+            target="_blank"
+            rel="noopener"
           >
             ¿Buscas otro diseño? Escríbenos
           </a>
@@ -255,5 +257,5 @@ const productsData = productos.map((producto) => ({
     </div>
   </div>
 
-  <Footer marca="WearOnOff" catalogoPdf={a.catalogo_pdf} />
+  <Footer marca="WearOnOff" catalogoPdf={a.catalogo_pdf} whatsapp={a.whatsapp_numero} />
 </Layout>

@@ -77,8 +77,8 @@
       "Machine wash at 30 °C without bleach, and tumble dry and iron on low. Do not dry clean.",
     "¿Hacen pedidos para equipos, clínicas u hospitales?":
       "Do you take orders for teams, clinics or hospitals?",
-    "Sí. Facilitamos pedidos grupales y personalización para equipos. Escríbenos a hola@wearonoff.com y te ayudamos con tu cotización.":
-      "Yes. We make group orders and team customization easy. Write to us at hola@wearonoff.com and we will help you with your quote.",
+    "Sí. Facilitamos pedidos grupales y personalización para equipos. Escríbenos y te ayudamos con tu cotización.":
+      "Yes. We make group orders and team customization easy. Write to us and we will help you with your quote.",
     "¿Puedo personalizar mi uniforme?": "Can I customize my uniform?",
     "Sí. Podemos personalizar tus prendas con logos, nombres o detalles del equipo. Cuéntanos qué necesitas y lo hacemos realidad.":
       "Yes. We can customize your garments with logos, names or team details. Tell us what you need and we will make it happen.",

@@ -48,7 +48,7 @@ faq_items:
   - pregunta: "¿Cómo debo lavar mis prendas?"
     respuesta: "Lávalas a máquina a 30 °C, sin blanqueador, y sécalas y plánchalas a baja temperatura. No usar lavado en seco."
   - pregunta: "¿Hacen pedidos para equipos, clínicas u hospitales?"
-    respuesta: "Sí. Facilitamos pedidos grupales y personalización para equipos. Escríbenos a hola@wearonoff.com y te ayudamos con tu cotización."
+    respuesta: "Sí. Facilitamos pedidos grupales y personalización para equipos. Escríbenos y te ayudamos con tu cotización."
   - pregunta: "¿Puedo personalizar mi uniforme?"
     respuesta: "Sí. Podemos personalizar tus prendas con logos, nombres o detalles del equipo. Cuéntanos qué necesitas y lo hacemos realidad."
   - pregunta: "¿Cómo obtengo el descuento para estudiantes?"
