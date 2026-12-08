@@ -1,6 +1,6 @@
 ---
 nombre: "Chaquetas"
-imagen: "/images/productos/52002.webp"
+imagen: "/images/productos/chaqueta.webp"
 enlace: "#productos"
 orden: 3
 ---

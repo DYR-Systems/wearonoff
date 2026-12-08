@@ -1,9 +1,10 @@
 ---
 interface Props {
   marca?: string;
+  catalogoPdf?: string;
 }
 
-const { marca = 'WearOnOff' } = Astro.props;
+const { marca = 'WearOnOff', catalogoPdf = '' } = Astro.props;
 const year = new Date().getFullYear();
 const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
 const home = path === '/' ? '' : '/';
@@ -33,6 +34,9 @@ const home = path === '/' ? '' : '/';
           <li><a href={`${home}#preguntas`}>Guía de tallas</a></li>
           <li><a href={`${home}#preguntas`}>Cuidado de la prenda</a></li>
           <li><a href={`${home}#telas`}>Materiales</a></li>
+          {catalogoPdf && (
+            <li><a href={catalogoPdf} target="_blank" rel="noopener">Catálogo PDF</a></li>
+          )}
           <li><a href={`${home}#preguntas`}>Personaliza tu uniforme</a></li>
         </ul>
       </div>

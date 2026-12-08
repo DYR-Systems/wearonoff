@@ -707,17 +707,18 @@ function wearonoffT(text, vars) {
     );
     var lines = items.map(function (item, index) {
       return wearonoffT(
-        "{index}. {name} — Color: {color} — Talla: {size} — Cantidad: {qty}",
+        "{index}. {name} — Color: {color} — Talla: {size} — Cantidad: {qty} — Precio: {precio}",
         {
           index: index + 1,
           name: wearonoffT(item.nombre),
           color: wearonoffT(item.colorNombre),
           size: item.size,
           qty: item.qty,
+          precio: item.precio,
         }
       );
     });
-    var message = wearonoffT("Hola, quiero cotizar:\n\n{lines}\n\nGracias.", {
+    var message = wearonoffT("Hola, quiero cotizar:\n\n{lines}\n\nLos precios mostrados son de referencia y se confirman por WhatsApp.\n\nGracias.", {
       lines: lines.join("\n"),
     });
     return "https://wa.me/" + phone + "?text=" + encodeURIComponent(message);

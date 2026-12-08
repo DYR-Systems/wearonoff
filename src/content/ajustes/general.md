@@ -1,5 +1,5 @@
 ---
-anuncio_texto: "Envío gratis en pedidos superiores a ₡35.000 · Devoluciones gratuitas"
+anuncio_texto: "Envío gratis en pedidos desde ₡35.000 · Devoluciones gratuitas"
 anuncio_enlace: "#colores"
 anuncio_enlace_texto: "Compra ahora"
 hero_eyebrow: "Indumentaria médica de lujo"
@@ -40,7 +40,7 @@ historia_texto: "Somos ticos con una idea clara: la ropa de trabajo también pue
 faq_titulo: "Preguntas frecuentes"
 faq_items:
   - pregunta: "¿Hacen envíos a todo Costa Rica?"
-    respuesta: "Sí. Entregamos de forma física en San José, Heredia y Pérez Zeledón, y enviamos a cualquier parte del país por Correos de Costa Rica. Además, el envío es gratis en pedidos superiores a ₡35.000."
+    respuesta: "Sí. Entregamos de forma física en San José, Heredia y Pérez Zeledón, y enviamos a cualquier parte del país por Correos de Costa Rica. Además, el envío es gratis en pedidos desde ₡35.000."
   - pregunta: "¿Puedo cambiar o devolver una prenda?"
     respuesta: "Sí. Aceptamos cambios y devoluciones de prendas sin uso y en buen estado. Escríbenos y coordinamos el proceso sin costo."
   - pregunta: "¿Cómo elijo mi talla?"
@@ -61,5 +61,5 @@ redes_handle: "HECHO PARA LA SALUD · #WEARONOFF"
 redes_instagram: "https://www.instagram.com/"
 redes_facebook: "https://www.facebook.com/"
 whatsapp_numero: "50660658625"
-catalogo_pdf: "/catalogos/catalogo.pdf"
+catalogo_pdf: "/catalogos/catalogo-wearonoff.pdf"
 ---

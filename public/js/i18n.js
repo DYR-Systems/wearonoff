@@ -24,8 +24,8 @@
     "Idioma": "Language",
 
     // Barra de anuncio y home
-    "Envío gratis en pedidos superiores a ₡35.000 · Devoluciones gratuitas":
-      "Free shipping on orders over ₡35,000 · Free returns",
+    "Envío gratis en pedidos desde ₡35.000 · Devoluciones gratuitas":
+      "Free shipping on orders from ₡35,000 · Free returns",
     "Indumentaria médica de lujo": "Luxury Medical Apparel",
     "ACTIVA TU ESENCIA.": "BE ON. BE YOU.",
     "Prendas profesionales, diseño contemporáneo, comodidad y funcionalidad, para acompañar a quienes dedican su trabajo a cuidar de los demás.":
@@ -64,8 +64,8 @@
     // Preguntas frecuentes
     "Preguntas frecuentes": "Frequently asked questions",
     "¿Hacen envíos a todo Costa Rica?": "Do you ship throughout Costa Rica?",
-    "Sí. Entregamos de forma física en San José, Heredia y Pérez Zeledón, y enviamos a cualquier parte del país por Correos de Costa Rica. Además, el envío es gratis en pedidos superiores a ₡35.000.":
-      "Yes. We deliver in person in San José, Heredia and Pérez Zeledón, and ship anywhere in the country through Correos de Costa Rica. Shipping is also free on orders over ₡35,000.",
+    "Sí. Entregamos de forma física en San José, Heredia y Pérez Zeledón, y enviamos a cualquier parte del país por Correos de Costa Rica. Además, el envío es gratis en pedidos desde ₡35.000.":
+      "Yes. We deliver in person in San José, Heredia and Pérez Zeledón, and ship anywhere in the country through Correos de Costa Rica. Shipping is also free on orders from ₡35,000.",
     "¿Puedo cambiar o devolver una prenda?": "Can I exchange or return a garment?",
     "Sí. Aceptamos cambios y devoluciones de prendas sin uso y en buen estado. Escríbenos y coordinamos el proceso sin costo.":
       "Yes. We accept exchanges and returns of unused garments in good condition. Write to us and we will coordinate the process at no cost.",
@@ -122,8 +122,8 @@
     "Tu carrito": "Your cart",
     "Tu carrito está vacío. Agrega una prenda desde la colección.":
       "Your cart is empty. Add a garment from the collection.",
-    "Los precios se confirman por WhatsApp. No se realiza ningún cobro en línea.":
-      "Prices are confirmed via WhatsApp. No online payment is made.",
+    "Los precios mostrados son de referencia y se confirman por WhatsApp. No se realiza ningún cobro en línea.":
+      "Displayed prices are for reference and are confirmed via WhatsApp. No online payment is made.",
     "Cotizar por WhatsApp": "Request a quote via WhatsApp",
     "Vaciar carrito": "Empty cart",
     "Quitar": "Remove",
@@ -155,6 +155,12 @@
 
     // Productos, categorías y colores
     "Conjunto quirúrgico": "Surgical set",
+    "Conjunto quirúrgico cuello Mao": "Mandarin collar surgical set",
+    "Conjunto quirúrgico cuello V": "V-neck surgical set",
+    "Enterizo quirúrgico": "Surgical jumpsuit",
+    "Chaqueta": "Jacket",
+    "Chaqueta médica": "Medical jacket",
+    "Chaquetas": "Jackets",
     "Uniforme quirúrgico": "Surgical uniform",
     "Conjunto con chaqueta": "Set with jacket",
     "Conjuntos": "Sets",
@@ -176,10 +182,10 @@
       "Editorial-design medical apparel for healthcare professionals. Comfort, quality and style for every shift.",
 
     // Mensajes generados por JavaScript
-    "Hola, quiero cotizar:\n\n{lines}\n\nGracias.":
-      "Hi, I would like a quote:\n\n{lines}\n\nThank you.",
-    "{index}. {name} — Color: {color} — Talla: {size} — Cantidad: {qty}":
-      "{index}. {name} — Color: {color} — Size: {size} — Quantity: {qty}",
+    "Hola, quiero cotizar:\n\n{lines}\n\nLos precios mostrados son de referencia y se confirman por WhatsApp.\n\nGracias.":
+      "Hi, I would like a quote:\n\n{lines}\n\nDisplayed prices are for reference and are confirmed via WhatsApp.\n\nThank you.",
+    "{index}. {name} — Color: {color} — Talla: {size} — Cantidad: {qty} — Precio: {precio}":
+      "{index}. {name} — Color: {color} — Size: {size} — Quantity: {qty} — Price: {precio}",
     "Color: {color} · Talla: {size}": "Color: {color} · Size: {size}",
     "Stock total del diseño: {count} unidad(es)":
       "Total stock for this design: {count} unit(s)",
